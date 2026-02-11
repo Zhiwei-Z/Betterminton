@@ -1,0 +1,8 @@
+{
+  "name": "Badminton Pro Analyzer",
+  "description": "An AI-powered badminton technique analyzer using Gemini 3 Pro for movement breakdown, frame extraction for visual feedback, and Veo for generating corrected movement visualizations.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
